@@ -88,6 +88,81 @@ Kitabım metin ve **teknik görsellerin** (grafik üzerindeki PA metodolojileri 
 
 ---
 
+### **3. Broker Seçimi ve Kısıtlamalar** ⚠️ ÖNEMLİ
+
+Otomatik trading botlarının kullanımı broker ve piyasalara göre farklı şekilde düzenlenebilir:
+
+**Bilmeniz Gerekenler:**
+- Bazı brokerler API aracılığıyla otomatik işlem açılmasını **yasaklar**
+- Bazı brokerler sadece **paper trading** (demo hesap) ile otomatik işlem yapılmasına izin verir
+- Bazı brokerler belirli saatlerde veya ürünlerde bot kullanımını **engeller**
+- **Kripto borsaları** genel olarak bot-dostu olsa da, ülke yasalarına bağlı olarak kısıtlanabilir
+
+**Bu Proje Kapsamında:**
+- Hangi broker API'lerinin destekleneceği, **projenin ilerleyen aşamalarında** topluluğun geri bildirimi ile belirlenecektir
+- Bot geliştirmesinden önce kullanacağınız broker'ın koşullarını **mutlaka kontrol edin**
+- Paper trading (demo) üzerinde test ettikten sonra, canlı piyasaya geçişte broker politikalarına uyun
+
+---
+
+### **4. Yasal ve Mali Yükümlülükler** ⚠️ KRİTİK
+
+**Bu proje, Türkiye hukuk çerçevesinde değerlendirilmiştir. Başka ülkelerde farklı kurallar geçerli olabilir.**
+
+#### **A) Yasal Durum - Otomatik Trading Botu**
+
+✓ **Yasaldır (Kendi Kullanımınız):**
+- Kendi adınıza, kendi borsadaki hesabınızda çalışan bir trading botu geliştirmek ve kullanmak prensipte yasaldır
+- Manipülasyon veya piyasa bozucu faaliyetlere girmemek şartıyla
+
+✗ **Lisans Gereklidir (Başka Adına İşlem):**
+- Eğer botunuzu **başkalarının hesabında** çalıştırmak istiyorsanız
+- **Başka yatırımcıların parasıyla** işlem yapmak istiyorsanız
+- **Yatırım danışmanlığı veya otomatik işlem hizmeti** sunmak istiyorsanız
+- **Sermaye Piyasası Kurulu (SPK)** izni ve lisansı **zorunludur**
+
+#### **B) Mali Danışmanlık Lisansı**
+
+**Bot "tavsiye" verirse:**
+- Eğer botunuz kullanıcılara **"al", "satış yap", "pozisyon kapat"** gibi öneriler sunuyorsa, bu "yatırım danışmanlığı" sayılabilir
+- Bu durumda **SPK lisansı** gerekebilir
+
+**Bu Proje Kapsamında:**
+- Bot, **otomatik işlem açıyor** (tavsiye değil, fiili işlem)
+- Yine de kullanıcıların **kendi sorumluluğunda** hareket etmelerini bilmesi önemlidir
+
+#### **C) Vergi ve Muhasebe**
+
+**Bireysel Kullanıcılar:**
+- Bottan elde edilen kazançlar **gelir vergisine** tabidir
+- Kripto paralar (2024'te) henüz tam düzenlenmeyen bir alan olsa da, **yüksek kazançlar** beyan edilmelidir
+- Tüm işlem geçmişinizi ve banka hareketlerinizi **arşivleyin**
+
+**Kurumsal Kullanıcılar:**
+- Tüm bot kazançları ve kayıpları **muhasebe kayıtlarında** (gelir tablosu, bilanço) raporlanmalıdır
+- **VUK (Vergi Usul Kanunu)** ve **TTK (Türk Ticaret Kanunu)** hükümlerine uymalısınız
+
+**Öneriler:**
+- Trading botunuzdan significant (önemli) kazanç elde ediyorsanız, bir **muhasebeci veya mali danışmana** danışın
+- Mevzuat düzenlemeler sık değişebildiğinden, **güncel bilgi** alın
+
+---
+
+### **5. Sorumluluk Reddi**
+
+**Bu Proje:**
+- Finansal tavsiye veya yatırım önerisi **değildir**
+- Yasal danışmanlık **değildir**
+- Trading yapmanın risklerini azaltmaz; **kendi riskinizi** yönetirsiniz
+
+**Kullanıcılar, şu konulardan sorumludur:**
+- Broker koşullarını önceden kontrol etmek
+- Yasal ve mali yükümlülüklerini yerine getirmek
+- Bot tarafından açılan işlemlerden kaynaklanan zararlardan
+- Kendi ülkesinin yasalarına uygun şekilde hareket etmek
+  
+---
+
 ## 🤝 Neye İhtiyacım Var? (Katkıda Bulunabilecek Alanlar)
 
 Bu projede yardımcı olabilecek **tüm uzmanlık alanlarına** ihtiyacım var:
